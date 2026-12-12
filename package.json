@@ -1,0 +1,20 @@
+{
+  "name": "paper-snap",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Paper Snap: photobooth, editor, shared sticker API and analytics",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "test": "node --test tests/api.test.cjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sharp": "^0.34.1"
+  }
+}

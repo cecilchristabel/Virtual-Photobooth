@@ -1,0 +1,44 @@
+/* ===== ANALYTICS PANEL (tema gelap, mengikuti kiosk) ===== */
+
+.an-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 16px; }
+.an-head .section-title { margin-bottom: 6px; }
+.an-eyebrow { margin: 0 0 6px; color: var(--accent-gold); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+.an-sub { margin: 0; color: var(--ink-light); font-size: 0.9rem; }
+.an-status { min-height: 20px; margin: 0 0 12px; color: var(--ink-light); font-size: 0.8rem; }
+.an-note { margin: 0 0 12px; padding: 10px 14px; border: 1.5px dashed var(--accent-gold); border-radius: var(--radius-sketch); color: var(--accent-gold); font-size: 0.85rem; }
+
+.an-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 16px; }
+
+.an-stat, .an-card {
+  padding: 18px;
+  border: var(--line-thin);
+  border-radius: var(--radius-sketch);
+  background: var(--paper-box);
+  box-shadow: 4px 4px 0 rgba(255, 255, 255, 0.18);
+}
+
+.an-stat span { display: block; color: var(--ink-light); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.an-stat strong { display: block; margin-top: 8px; color: #fff; font: 700 1.9rem var(--font-display); }
+
+.an-charts { display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px; margin-bottom: 16px; }
+.an-card h3 { margin: 0 0 14px; color: #fff; font: 700 1.05rem var(--font-display); }
+.an-chart { position: relative; height: 260px; }
+
+.an-table-scroll { overflow-x: auto; }
+.an-card table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.88rem; }
+.an-card th, .an-card td { padding: 10px 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.an-card th { color: var(--ink-light); font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.an-card tbody tr:last-child td { border-bottom: 0; }
+
+@media (max-width: 1100px) {
+  .an-stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 860px) {
+  .an-charts { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 500px) {
+  .an-head { flex-direction: column; }
+  .an-stats { grid-template-columns: 1fr; }
+}

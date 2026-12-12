@@ -1,22 +1,22 @@
 @font-face {
   font-family: 'ITC Blackadder';
-  src: url('Aset/Blackadder ITC Std Regular.otf') format('opentype');
+  src: url('../Aset/Blackadder ITC Std Regular.otf') format('opentype');
 }
 @font-face {
   font-family: 'PixelOperator';
-  src: url('Aset/PixelOperator.ttf') format('truetype');
+  src: url('../Aset/PixelOperator.ttf') format('truetype');
 }
 @font-face {
   font-family: 'CoalhandLuke';
-  src: url('Aset/CoalhandLuke TRIAL.otf') format('opentype');
+  src: url('../Aset/CoalhandLuke TRIAL.otf') format('opentype');
 }
 @font-face {
   font-family: 'Droid Serif';
-  src: url('Aset/droid-serif.regular.ttf') format('truetype');
+  src: url('../Aset/droid-serif.regular.ttf') format('truetype');
 }
 @font-face {
   font-family: 'Lavonia';
-  src: url('Aset/EDLavonia-Regular.ttf') format('truetype');
+  src: url('../Aset/EDLavonia-Regular.ttf') format('truetype');
 }
 
 /* Base Landing Page */
@@ -246,10 +246,10 @@ body.on-landing { background: #202020; }
 }
 
 /* Objek Kertas How to */
-#landingView .paper-pink { background-image: url('Aset/kertas pink.png'); }
-#landingView .paper-yellow { background-image: url('Aset/kertas kuning.png'); }
-#landingView .paper-green { background-image: url('Aset/kertas hijau.png'); }
-#landingView .paper-blue { background-image: url('Aset/kertas biru.png'); }
+#landingView .paper-pink { background-image: url('../Aset/kertas pink.png'); }
+#landingView .paper-yellow { background-image: url('../Aset/kertas kuning.png'); }
+#landingView .paper-green { background-image: url('../Aset/kertas hijau.png'); }
+#landingView .paper-blue { background-image: url('../Aset/kertas biru.png'); }
 #landingView .paper-content {
   text-align: center;
   color: #2b2b2b;
