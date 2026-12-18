@@ -1,16 +1,3 @@
-# Paper Snap V3 — Integrated Photobooth
-
-Gabungan `scratch uas(2).zip` (landing page, Studio, Analytics, Express) dan `snap_club_shared_stickers(2).zip` (sticker editor dan shared sticker API). Satu server, satu port, tanpa kebutuhan server kedua.
-
-## Menjalankan di Windows / VS Code
-
-1. Ekstrak ZIP. Buka folder `PaperSnap_Integrated` di VS Code.
-2. Gunakan Node.js **22.13 atau lebih baru** (`node -v`) dan npm.
-3. Buka Terminal, jalankan `npm install`, lalu `npm start`.
-4. Buka `http://localhost:3000` di Chrome/Edge dan izinkan kamera. Jika kamera tidak tersedia, gunakan Upload Photo(s).
-5. Opsional: untuk tipografi asli di semua bagian, salin sendiri font dari folder `scratch uas/public/Aset/` pada ZIP sumber Anda ke `public/Aset/`: Blackadder ITC, PixelOperator, CoalhandLuke, Droid Serif, EDLavonia. Font biner tidak disertakan pada paket ini; logo Paper Snap sudah berupa PNG dan tersedia fallback. Google Fonts dan grafik Chart.js memakai CDN, sehingga grafik memerlukan koneksi internet.
-
-Jangan membuka index.html langsung atau memakai Live Server untuk pengujian full-stack; API dilayani Express. `npm install` menghasilkan package-lock.json baru karena dependensi sharp ditambahkan.
 
 ## Flow
 
